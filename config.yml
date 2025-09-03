@@ -1,0 +1,26 @@
+backend:
+  name: github
+  repo: camiiiii1111/pagina-mam-
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "content"
+    label: "Página Principal"
+    editor:
+      preview: false
+    files:
+      - file: "index.md"
+        label: "Contenido del Sitio"
+        name: "index"
+        fields:
+          - {label: "Título Principal (Inicio)", name: "heroTitle", widget: "string"}
+          - {label: "Subtítulo (Inicio)", name: "heroSubtitle", widget: "string"}
+          - {label: "Biografía", name: "biography", widget: "markdown"}
+          - {label: "Propuestas", name: "proposals", widget: "list", fields: [
+              {label: "Título", name: "title", widget: "string"},
+              {label: "Descripción", name: "description", widget: "markdown"}
+            ]}
+          - {label: "Foto de Biografía", name: "bioPhoto", widget: "image"}
